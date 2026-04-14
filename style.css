@@ -1,0 +1,254 @@
+/*
+Filename: style.css
+Author: Chanlymey Kang
+Purpose: Provides consistent layout and presentation
+*/
+
+/*  ELEMENT SELECTORS & BACKGROUND */
+#indexbanner {
+    background-image: url("images/background.jpg");
+    background-size: cover;
+    background-position: center;
+	
+	padding:95px;
+
+    border: 3px solid #333;
+    border-radius: 80px 0px 80px 0px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+#indexbanner h1 {
+    margin: 0;
+}
+
+#indexbanner nav {
+    margin-top: 5px;
+}
+/* HEADINGS */
+h1 {
+    font: bold 2.5em Arial, sans-serif;
+    text-align: center;
+    padding: 20px 0;
+    margin: 0;
+}
+
+/*  PAGE CONTAINER */
+#page_container {
+    width: 98%;
+    max-width: 1100px;
+    margin: 5px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.625);
+    border: 3px solid #333;
+    border-radius: 80px 80px 80px 80px;
+}
+
+/* TEXT STYLES */
+#sub1,
+.feature-text {
+    font-size: 1.2em;
+    color: black;
+    line-height: 1.6;
+}
+
+/*  NAVIGATION */
+.menu {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.menu li a {
+    display: block;
+    padding: 12px 20px;
+    background-color: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+
+    /* realistic small shadow under button */
+    box-shadow: 0 3px 0 #444;
+
+    transition: all 0.2s ease;
+}
+
+.menu li a:hover {
+    background-color: #777;
+}
+
+.menu li a:active {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 #444;
+}
+
+/* submenu hidden by default */
+.submenu {
+    display: none;
+    position: absolute;
+    list-style: none;
+    padding: 0;
+    margin-top: 5px;
+}
+
+/* show submenu when hovering Topic */
+.menu li:hover .submenu {
+    display: block;
+}
+
+/* submenu styling */
+.submenu li a {
+    display: block;
+    padding: 10px 15px;
+    background-color: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 5px;
+}
+
+.submenu li a:hover {
+    background-color: #777;
+}
+
+.submenu-title {
+    padding: 10px 15px;
+    background-color: #333;
+    color: white;
+    font-weight: bold;
+    border-radius: 6px;
+    margin-top: 4px;
+    cursor: default;
+}
+
+/*  TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th {
+    background-color: #dcdde1;
+    padding: 12px;
+    border: 1px solid #999;
+}
+
+td {
+    background-color: #ffffff;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+
+
+
+/* FOOTER */
+footer {
+    clear: both;
+    width: 100%;
+    background-color: #222;
+    color: #fff;
+    padding: 20px 0;
+    font-style: italic;
+}
+
+#main-footer p {
+    text-align: center;
+}
+
+/* Topic Styles
+* Topic 3
+*
+/* 
+filename: lab04 
+author: Ellisandra Gardner	 
+created: 24/03/26
+last mod/fied: 24/03/26 
+description: lab04.html
+*/
+/* Topic Styles
+* Topic 
+*/
+/* TOPIC BANNER */
+#topic_banner {
+    background-image: url("images/tbanner.jpg");
+    background-size: cover;
+    background-position: center;
+
+    padding: 160px 20px;
+
+    border: 3px solid #333;
+    border-radius: 80px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+}
+
+#topic_banner h1 {
+    text-shadow: 2px 2px 5px black;
+    margin: 0;
+}
+
+#topic_banner nav {
+    margin-top: 5px;
+}
+
+/* Aside*/
+aside {
+    width: 30%;
+    float: right;
+    border: 4px inset purple;
+    margin: 1em;
+    padding: 1em;
+    background-color: #f9f9f9;
+    font-style: italic;
+}
+/* lab04 info (kept as-is, just cleaned formatting) */
+aside, footer {
+    font-style: italic;
+}
+
+/* TOPIC 3 BANNER */
+#t3banner {
+    background-image: url(images/t3banner.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+#tfigcaption {
+	text-align: center;
+}
+*/
+/* IMAGE FIGURE */
+#t3imgfig {
+    float: right;
+    margin: 5px 0px 5px 5px;
+    border: 5px solid black;
+    text-align: center;
+}
+
+/* SIDEBAR */
+#t3sidebar {
+    float: right;
+    text-align: center;
+    margin: 5px 0px 5px 5px;
+    border: 5px solid black;
+    width: 30%;
+}
